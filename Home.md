@@ -13,5 +13,6 @@
 
 ## Communication
 
+* Lise de discussion : https://groups.google.com/forum/#!forum/eymoutiers-fab-lab
 * Facebook : https://www.facebook.com/mondeallantvers
 * Flyer : 
