@@ -17,9 +17,9 @@ Les Fab Labs sont disponibles comme une ressource communautaire, qui propose un 
 
 **Quelles sont vos responsabilités ?**
 
-> Sécurité : Ne blesser personne et ne pas endommager l’équipement.
-> Fonctionnement : Aider à nettoyer, maintenir et améliorer le Lab.
-> Connaissances :  Contribuer à la documentation et aux connaissances des autres
+  * Sécurité : Ne blesser personne et ne pas endommager l’équipement.
+  * Fonctionnement : Aider à nettoyer, maintenir et améliorer le Lab.
+  * Connaissances :  Contribuer à la documentation et aux connaissances des autres
 
 **Qui possède les inventions faites dans un Fab Lab ?**
 
