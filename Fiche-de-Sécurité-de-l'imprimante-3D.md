@@ -19,7 +19,7 @@ Lors de l'impression, la fonte du plastique ABS dégage des particules fines (le
 _Consignes:_
 
 * **Fermez les portes de l'imprimante pendant l'impression**
-* Ne collez votre nez à la vitre pendant l'impression
+* Ne collez pas votre nez à la vitre pendant l'impression
 * Mettez un masque respiratoire au moment d'ouvrir la porte 
 * Autant que possible, aérez la pièce pendant et après une impression
 
@@ -31,7 +31,7 @@ Les risques d'incendie ou d'accidents sont réels.
 _Consignes:_
 
 * **Fermez les portes de l'imprimante pendant l'impression**
-* Ne jamais laisser l'imprimante en marche sans surveillance. 
+* Ne laissez jamais l'imprimante en marche sans surveillance. 
 * Si vous devez quitter le Fab Lab en cours d'impression, appuyer sur le bouton "pause" et relancer l'impression à votre retour.
 
 # Plus d'info
