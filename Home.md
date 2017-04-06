@@ -3,7 +3,7 @@
 ## 
 
 * La [[Charte]]
-* [[Consignes de Sécurité]]
+* [[Fiche de Sécurité Imprimante 3D]]
 
 ## Projets
 
